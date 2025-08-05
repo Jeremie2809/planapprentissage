@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan d'Apprentissage IA pour l'Équipe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 400px;
+            }
+        }
+        .flow-arrow {
+            font-size: 2.5rem;
+            color: #FFC300;
+            line-height: 1;
+        }
+        .flow-box {
+            border: 2px solid #3357FF;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white">
+
+    <div class="container mx-auto p-4 md:p-8">
+
+        <header class="text-center mb-12 md:mb-20">
+            <h1 class="text-4xl md:text-6xl font-black text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-blue-600 mb-4">Plan d'Apprentissage Optimisé</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto">De développeur JavaScript à expert en Intelligence Artificielle : notre feuille de route pour devenir les leaders de la tech au Congo.</p>
+        </header>
+
+        <main class="space-y-16 md:space-y-24">
+
+            <section id="phase1" class="bg-slate-800/50 rounded-2xl shadow-2xl p-6 md:p-8 transform hover:scale-[1.02] transition-transform duration-300">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h2 class="text-sm font-bold uppercase text-cyan-400 mb-2">Phase 1 (1-2 Mois)</h2>
+                        <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Maîtrise des Outils d'IA</h3>
+                        <p class="text-slate-300 mb-6">L'objectif est d'intégrer immédiatement l'IA dans notre flux de travail quotidien pour booster notre productivité et nous familiariser avec ses concepts. Nous utiliserons des outils comme GitHub Copilot pour coder plus vite, mieux et plus intelligemment.</p>
+                        <div class="space-y-3">
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Maîtrise de GitHub Copilot / Tabnine</p>
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Prompt Engineering pour le Code</p>
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Débogage Assisté par l'IA</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="chart-container">
+                            <canvas id="productivityChart"></canvas>
+                        </div>
+                         <p class="text-center text-sm text-slate-400 mt-2">Estimation de la réduction du temps de codage grâce à l'intégration des assistants IA.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="phase2" class="bg-slate-800/50 rounded-2xl shadow-2xl p-6 md:p-8 transform hover:scale-[1.02] transition-transform duration-300">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                     <div class="order-2 md:order-1">
+                        <div class="chart-container">
+                            <canvas id="skillsChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm text-slate-400 mt-2">Répartition des compétences clés à acquérir durant cette phase cruciale.</p>
+                    </div>
+                    <div class="order-1 md:order-2">
+                        <h2 class="text-sm font-bold uppercase text-cyan-400 mb-2">Phase 2 (2-4 Mois)</h2>
+                        <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Intégration des LLM</h3>
+                        <p class="text-slate-300 mb-6">Nous passons de simples utilisateurs d'outils à de véritables architectes de solutions. L'objectif est de manipuler les Large Language Models (LLM) via des APIs pour construire des applications intelligentes avec notre stack JavaScript/Node.js.</p>
+                        <div class="mt-6 p-4 bg-slate-900 rounded-lg">
+                            <h4 class="font-bold text-center mb-4">Flux d'une Application avec LLM</h4>
+                            <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-center">
+                                <div class="flow-box p-3 rounded-lg w-full md:w-auto">App Node.js</div>
+                                <div class="flow-arrow transform md:-rotate-0">↓</div>
+                                <div class="flow-box p-3 rounded-lg w-full md:w-auto">Requête API</div>
+                                 <div class="flow-arrow transform md:-rotate-0">↓</div>
+                                <div class="flow-box p-3 rounded-lg w-full md:w-auto">Modèle LLM</div>
+                                 <div class="flow-arrow transform md:-rotate-0">↓</div>
+                                <div class="flow-box p-3 rounded-lg w-full md:w-auto">Réponse Traitée</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <section id="phase3" class="bg-slate-800/50 rounded-2xl shadow-2xl p-6 md:p-8 transform hover:scale-[1.02] transition-transform duration-300">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h2 class="text-sm font-bold uppercase text-cyan-400 mb-2">Phase 3 (4-6+ Mois)</h2>
+                        <h3 class="text-3xl md:text-4xl font-extrabold mb-4">Spécialisation et Expertise</h3>
+                        <p class="text-slate-300 mb-6">L'objectif final : devenir des experts capables de concevoir et déployer des solutions IA complexes, robustes et sécurisées. Nous nous concentrerons sur l'architecture de solutions, la gestion avancée des données et l'éthique de l'IA, des compétences cruciales pour les projets GovTech.</p>
+                         <div class="space-y-3">
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Architecture de solutions IA scalables</p>
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Gestion avancée des données avec MongoDB</p>
+                            <p class="flex items-center"><span class="text-cyan-400 mr-3">✓</span> Sécurité et éthique de l'IA</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="chart-container">
+                            <canvas id="expertiseChart"></canvas>
+                        </div>
+                        <p class="text-center text-sm text-slate-400 mt-2">Domaines d'expertise visés pour devenir des architectes de solutions IA complets.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="transversal-skills" class="text-center">
+                 <h2 class="text-3xl md:text-4xl font-extrabold mb-8">Compétences Transversales Clés</h2>
+                 <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                     <div class="bg-slate-800 p-6 rounded-xl transform hover:-translate-y-2 transition-transform">
+                         <div class="text-5xl mb-3">🔄</div>
+                         <h3 class="font-bold text-lg">Gestion Agile</h3>
+                         <p class="text-sm text-slate-400">Pour livrer de la valeur rapidement et s'adapter.</p>
+                     </div>
+                     <div class="bg-slate-800 p-6 rounded-xl transform hover:-translate-y-2 transition-transform">
+                         <div class="text-5xl mb-3">💬</div>
+                         <h3 class="font-bold text-lg">Communication</h3>
+                         <p class="text-sm text-slate-400">Pour vulgariser l'IA et convaincre nos partenaires.</p>
+                     </div>
+                      <div class="bg-slate-800 p-6 rounded-xl transform hover:-translate-y-2 transition-transform">
+                         <div class="text-5xl mb-3">💡</div>
+                         <h3 class="font-bold text-lg">Résolution de Problèmes</h3>
+                         <p class="text-sm text-slate-400">Pour concevoir des solutions innovantes et efficaces.</p>
+                     </div>
+                      <div class="bg-slate-800 p-6 rounded-xl transform hover:-translate-y-2 transition-transform">
+                         <div class="text-5xl mb-3">📡</div>
+                         <h3 class="font-bold text-lg">Veille Technologique</h3>
+                         <p class="text-sm text-slate-400">Pour rester à la pointe des avancées de l'IA.</p>
+                     </div>
+                 </div>
+            </section>
+
+        </main>
+
+        <footer class="text-center mt-16 md:mt-24 pt-8 border-t border-slate-700">
+            <p class="text-slate-400">&copy; 2025 Avenir Numérique Congo. Bâtissons ensemble le futur de la tech.</p>
+        </footer>
+
+    </div>
+
+    <script>
+        const wrapLabel = (str, maxWidth) => {
+            if (str.length <= maxWidth) {
+                return str;
+            }
+            const words = str.split(' ');
+            let lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxWidth && currentLine.length > 0) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        };
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const commonChartOptions = {
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: '#cbd5e1'
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+        };
+
+        const palette = {
+            blue: '#3357FF',
+            yellow: '#FFC300',
+            green: '#33FF57',
+            orange: '#FF5733',
+            red: '#C70039',
+            cyan: '#22d3ee'
+        };
+
+        const productivityData = {
+            labels: ['Développement Web', 'Débogage de Code', 'Tâches Répétitives', 'Prototypage Rapide'],
+            datasets: [{
+                label: 'Sans IA (Heures)',
+                data: [10, 5, 8, 12],
+                backgroundColor: palette.blue,
+                borderColor: palette.blue,
+                borderWidth: 1
+            }, {
+                label: 'Avec IA (Heures)',
+                data: [6, 2.5, 2, 5],
+                backgroundColor: palette.cyan,
+                borderColor: palette.cyan,
+                borderWidth: 1
+            }]
+        };
+        new Chart(document.getElementById('productivityChart'), {
+            type: 'bar',
+            data: productivityData,
+            options: { ...commonChartOptions,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(203, 213, 225, 0.2)' },
+                        ticks: { color: '#cbd5e1' }
+                    },
+                    x: {
+                        grid: { color: 'rgba(203, 213, 225, 0.1)' },
+                        ticks: { color: '#cbd5e1' }
+                    }
+                }
+            }
+        });
+
+        const skillsData = {
+            labels: ['Concepts Fondamentaux IA/ML', 'Intégration APIs de LLM', wrapLabel('Prompt Engineering Avancé', 16), 'TensorFlow.js'],
+            datasets: [{
+                label: 'Focus des Compétences',
+                data: [25, 40, 25, 10],
+                backgroundColor: [palette.blue, palette.cyan, palette.green, palette.yellow],
+                hoverOffset: 4
+            }]
+        };
+        new Chart(document.getElementById('skillsChart'), {
+            type: 'doughnut',
+            data: skillsData,
+            options: { ...commonChartOptions }
+        });
+
+        const expertiseData = {
+            labels: ['Architecture IA', 'Sécurité', 'Éthique & Biais', wrapLabel('Optimisation de Modèles LLM', 16), 'Gestion Données (MongoDB)'],
+            datasets: [{
+                label: 'Niveau d\'Expertise Visé',
+                data: [90, 75, 70, 80, 85],
+                fill: true,
+                backgroundColor: 'rgba(51, 87, 255, 0.2)',
+                borderColor: palette.blue,
+                pointBackgroundColor: palette.blue,
+                pointBorderColor: '#fff',
+                pointHoverBackgroundColor: '#fff',
+                pointHoverBorderColor: palette.blue
+            }]
+        };
+        new Chart(document.getElementById('expertiseChart'), {
+            type: 'radar',
+            data: expertiseData,
+            options: { ...commonChartOptions,
+                 scales: {
+                    r: {
+                        angleLines: { color: 'rgba(203, 213, 225, 0.2)' },
+                        grid: { color: 'rgba(203, 213, 225, 0.2)' },
+                        pointLabels: { color: '#cbd5e1', font: {size: 11}},
+                        ticks: {
+                            color: '#cbd5e1',
+                            backdropColor: 'rgba(0,0,0,0.5)',
+                             stepSize: 20
+                        },
+                         min: 0,
+                         max: 100
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
